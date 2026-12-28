@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hogwarts — Tu vida mágica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="parchment"></div>
+  <main id="app">
+    <aside class="sidebar">
+      <button class="crest-button" id="crestButton" aria-label="Volver al inicio"><span class="crest">H</span></button>
+      <nav>
+        <button class="nav-btn active" data-view="life"><span>⌂</span><b>Vida</b></button>
+        <button class="nav-btn" data-view="classes"><span>✦</span><b>Clases</b></button>
+        <button class="nav-btn" data-view="diary"><span>▧</span><b>Diario</b></button>
+        <button class="nav-btn" data-view="map"><span>⌖</span><b>Mapa</b></button>
+      </nav>
+      <button class="settings" id="resetBtn" title="Reiniciar partida">↻</button>
+    </aside>
+
+    <section class="stage">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">HOGWARTS</p>
+          <h1 id="pageTitle">Tu vida mágica</h1>
+        </div>
+        <div class="year-pill"><span id="yearLabel">1.º curso</span><i></i></div>
+      </header>
+
+      <div class="content">
+        <section class="left-column">
+          <article class="character-card">
+            <div class="portrait-wrap">
+              <div class="portrait" id="portrait"><div class="hair"></div><div class="face"><i></i></div><div class="robe"></div></div>
+              <span class="level" id="levelBadge">LV. 1</span>
+            </div>
+            <div class="identity">
+              <p id="houseText">Aún sin asignar</p>
+              <h2 id="characterName">Jugador Nuevo</h2>
+              <div class="xp-row"><span>Experiencia</span><strong id="xpText">0 / 100</strong></div>
+              <div class="xp-track"><div id="xpBar"></div></div>
+            </div>
+          </article>
+
+          <article class="stats-card">
+            <h3><span>✧</span> Tus atributos</h3>
+            <div id="statsList"></div>
+          </article>
+        </section>
+
+        <section class="main-column">
+          <div id="viewRoot"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+  <script src="game.js"></script>
+</body>
+</html>
